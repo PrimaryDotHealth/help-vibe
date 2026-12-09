@@ -65,7 +65,7 @@ end
 
 gem "lexxy", "~> 1.0"
 
-gem "cuprite", "~> 0.20", group: :test
+gem "cuprite", "~> 1.0", group: :test
 
 gem "diff-lcs", "~> 2.0"
 
