@@ -73,4 +73,4 @@ gem "jwt", "~> 3.3"
 
 gem "csv", "~> 3.3"
 
-gem "commonmarker", "~> 2.10"
+gem "commonmarker", "~> 3.0"
